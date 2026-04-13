@@ -1,9 +1,3 @@
-Perfect move 👏 — strong projects ALWAYS start with good documentation.
-
-Below is a **startup-quality README** you can paste into the main repo (or copy into all 3 repos with slight edits later).
-
----
-
 # 🚀 GrowthPilot
 
 ### AI Growth Automation Platform
